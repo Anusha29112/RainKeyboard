@@ -1,0 +1,9 @@
+{
+    "theme": "Rain",
+    "volume": 80,
+    "enabled": true,
+    "run_on_startup": false,
+    "run_in_background": true,
+    "window_width": 850,
+    "window_height": 650
+}
